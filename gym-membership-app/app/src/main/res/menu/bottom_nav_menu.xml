@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="Beranda" />
+    <item
+        android:id="@+id/membersFragment"
+        android:icon="@drawable/ic_people"
+        android:title="Member" />
+    <item
+        android:id="@+id/checkInFragment"
+        android:icon="@drawable/ic_checkin"
+        android:title="Check In" />
+    <item
+        android:id="@+id/settingsFragment"
+        android:icon="@drawable/ic_settings"
+        android:title="Pengaturan" />
+</menu>

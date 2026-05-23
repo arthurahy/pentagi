@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">J ROCK Fitness Center</string>
+    <string name="gym_tagline">Fitness Center Terbaik di Kotamu</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="home">Beranda</string>
+    <string name="members">Member</string>
+    <string name="check_in">Check In/Out</string>
+    <string name="face_recognition">Wajah</string>
+    <string name="settings">Pengaturan</string>
+    <string name="add_member">Tambah Member</string>
+    <string name="edit_member">Edit Member</string>
+    <string name="member_name">Nama Lengkap</string>
+    <string name="phone">No. HP</string>
+    <string name="email">Email</string>
+    <string name="address">Alamat</string>
+    <string name="membership_type">Jenis Keanggotaan</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="search_member">Cari member...</string>
+    <string name="active_members">Member Aktif</string>
+    <string name="today_visitors">Pengunjung Hari Ini</string>
+    <string name="inside_now">Sedang di Dalam</string>
+    <string name="check_in_btn">Check In Manual</string>
+    <string name="face_check_in">Check In Wajah</string>
+    <string name="registration_fee">Biaya Pendaftaran</string>
+    <string name="membership_fee">Biaya Keanggotaan</string>
+    <string name="expiry_date">Tanggal Kadaluarsa</string>
+    <string name="no_members">Belum ada member</string>
+    <string name="sync_sheets">Sinkronisasi ke Google Sheets</string>
+    <string name="spreadsheet_id">ID Spreadsheet</string>
+    <string name="open_07_20">Buka: 07:30 – 20:00</string>
+    <string name="closed_sunday">Minggu: Tutup</string>
+    <string name="instagram">@jrock_gym</string>
+</resources>

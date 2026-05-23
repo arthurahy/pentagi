@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.jrockgym.app.ui.login.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.jrockgym.app.ui.home.HomeFragment"
+        android:label="Beranda"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_membersFragment"
+            app:destination="@id/membersFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_checkInFragment"
+            app:destination="@id/checkInFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_faceRecognitionFragment"
+            app:destination="@id/faceRecognitionFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/membersFragment"
+        android:name="com.jrockgym.app.ui.members.MembersFragment"
+        android:label="Member"
+        tools:layout="@layout/fragment_members">
+        <action
+            android:id="@+id/action_membersFragment_to_memberDetailFragment"
+            app:destination="@id/memberDetailFragment" />
+        <action
+            android:id="@+id/action_membersFragment_to_addEditMemberFragment"
+            app:destination="@id/addEditMemberFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/memberDetailFragment"
+        android:name="com.jrockgym.app.ui.members.MemberDetailFragment"
+        android:label="Detail Member"
+        tools:layout="@layout/fragment_member_detail">
+        <argument
+            android:name="memberId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_memberDetailFragment_to_addEditMemberFragment"
+            app:destination="@id/addEditMemberFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditMemberFragment"
+        android:name="com.jrockgym.app.ui.members.AddEditMemberFragment"
+        android:label="Tambah/Edit Member"
+        tools:layout="@layout/fragment_add_edit_member">
+        <argument
+            android:name="memberId"
+            app:argType="long"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/checkInFragment"
+        android:name="com.jrockgym.app.ui.checkin.CheckInFragment"
+        android:label="Check In/Out"
+        tools:layout="@layout/fragment_check_in">
+        <action
+            android:id="@+id/action_checkInFragment_to_faceRecognitionFragment"
+            app:destination="@id/faceRecognitionFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/faceRecognitionFragment"
+        android:name="com.jrockgym.app.ui.facerecog.FaceRecognitionFragment"
+        android:label="Face Recognition"
+        tools:layout="@layout/fragment_face_recognition" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.jrockgym.app.ui.settings.SettingsFragment"
+        android:label="Pengaturan"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>

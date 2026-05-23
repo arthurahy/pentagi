@@ -1,0 +1,8 @@
+-keep class com.google.api.** { *; }
+-keep class com.google.auth.** { *; }
+-keep class com.google.gson.** { *; }
+-keep class com.jrockgym.app.data.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn com.google.api.**
+-dontwarn com.google.auth.**

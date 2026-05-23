@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M0,0h108v108H0z"/>
+
+    <!-- Dumbbell icon centered -->
+    <path
+        android:fillColor="#F5B800"
+        android:pathData="M79.57,58.86L82,56.43 79.57,54 72,61.57 46.43,36 54,28.43 51.57,26 49.14,28.43 47.71,27 44.57,30.14 43.14,28.71 40.71,31.14l2.43,1.43L38,37.71l2.43,1.43L36,43.57 38.43,46 46,38.43 69.57,62 62,69.57 64.43,72l2.43,-2.43 1.43,1.43 3.14,-3.14 2.43,1.43 2.43,-2.43 -2.43,-1.43L79,59.29z"/>
+
+    <!-- "JR" text -->
+    <path
+        android:fillColor="#F5B800"
+        android:pathData="M20,72 L20,60 L26,60 Q30,60 30,64 Q30,67 27,68 L30,72 L26,72 L24,68 L23,68 L23,72 Z M23,62 L23,66 L26,66 Q27,66 27,64 Q27,62 26,62 Z"
+        android:strokeWidth="0"/>
+</vector>
